@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITR | Order</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <h2>SITR</h2>
+            <h3>YOUR ORDER</h3>
+        </div>
+    </header>
+    <main>
+        <h1>Place Your Order</h1>
+        <p>Complete your information to place your order</p>
+        <form>
+            <label>Customer Name:</label>
+            <input type="text" placeholder="Enter your full name" required>
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter your phone number" required>
+            <label>Product Name:</label>
+            <input type="text" placeholder="Enter product name" required>
+            <label>Collection:</label>
+            <select required>
+                <option value="">Choose Collection</option>
+                <option>Summer</option>
+                <option>Winter</option>
+            </select>
+            <label>Size:</label>
+            <select required>
+                <option value="">Choose Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+                <option>XL</option>
+            </select>
+
+            <label>Color:</label>
+            <input type="text" placeholder="Enter your preferred color">
+            <label>Quantity:</label>
+            <input type="number" min="1" placeholder="Enter quantity" required>
+            <label>Governorate:</label>
+            <input type="text" placeholder="Enter your governorate" required>
+            <label>Address:</label>
+            <textarea placeholder="Enter your full address" required></textarea>
+            <button type="submit">Submit Order</button>
+        </form>
+        <section class="contact">
+            <h2>Need Help?</h2>
+            <p>Contact SITR for any questions or inquiries</p>
+            <p>
+                Phone:
+                <a href="tel:01060618371">01060618371</a>
+            </p>
+            <p>
+                WhatsApp:
+                <a href="https://wa.me/201060618371" target="_blank">
+                    Chat with us
+                </a>
+            </p>
+        </section>
+        <section class="navigation">
+            <a href="home.html">Back to Home</a>
+            <a href="summer.html">Summer Collection</a>
+            <a href="winter.html">Winter Collection</a>
+        </section>
+    </main>
+</body>
+</html>

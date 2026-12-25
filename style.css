@@ -1,0 +1,224 @@
+body{background-image: url("images/Telegram Desktop/photo_2026-12-09_10-47-45.jpg");
+background-size:cover;
+ 
+background-repeat:no-repeat ;
+min-height: 100vh;
+color: #673c2b;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding-left: 0px;
+position: relative;
+ 
+background-position: center;
+ 
+ 
+}
+div{text-align: center;
+margin-left:0px;}
+
+h1{font-size: 165px;
+font-family: 'Great Vibes',cursive;
+ font-weight: normal;
+margin: 0;
+line-height: 0.8;}
+p{font-size: 30px;
+font-style: italic;
+text-align: center;
+margin: 0 0 25px 0;
+padding-left: 0px;}
+
+ .shop-btn{
+   margin-left:50px ;
+    background-color: #462a1f;
+    color: #ffffff;
+   text-decoration: none;
+    padding: 13px 35px;
+border-radius: 999px;
+font-size: 20px;
+}
+.fof{
+  color: #462a1f;
+  text-decoration: none;
+  font-size: 18px;
+}
+/*account page*/
+
+     .top-brand {
+         position: relative;
+         top: -100px;
+         left: 10px;
+          
+        display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  color: #462a1f;
+  width: 100%;
+  margin :0 px;
+   
+box-sizing: border-box;}
+
+.top-brand .logo-icon {
+  font-size: 56px;
+  line-height: 1;}
+
+.top-brand .brand-en {
+  font-size: 62px;
+  font-weight: 700;
+  letter-spacing: 5px;
+  line-height: 1;}
+
+.top-brand .separator {
+  font-size: 54px;
+  font-weight: 200;
+  line-height: 1;}
+
+.top-brand .brand-ar {
+  font-size: 62px;
+  font-weight: 700;
+  line-height: 1;}
+.Welcome-section {
+    text-align: center;
+}
+.account-container {
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+     
+}
+
+  .account-container h1 {
+font-size: 50px;
+font-family: Georgia, serif;
+font-weight: 400;
+margin-top: -20px;
+ line-height: 2;
+text-align: center;
+}
+.account-btn {
+    display: block;
+    width: 220px;
+    padding: 15px;
+    margin: 15px auto;
+    background-color: #79583F;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;}
+
+
+    
+    /* .account-page {
+        background-image: none;
+        background-color: #D8c2A8;
+    } */
+  /* login page */
+
+body.login-page {
+  background-image: none;
+  background-color: #F3E6D6;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  width: 100%;
+  min-height: 100vh;
+  text-align: center;
+  padding: 60px 40px;
+  background-color: #F3E6D6;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container h1 {
+  font-family: Georgia, serif;
+  font-size: 54px;
+  color: #673c2b;
+  margin: 0 0 12px 0;
+}
+
+.login-container p {
+  font-size: 19px;
+  color: #8A6B55;
+  margin: 0 0 28px 0;
+  padding: 0;
+  font-style: normal;
+}
+
+.login-container input {
+  display: block;
+  width: 380px;
+  padding: 15px 18px;
+  margin: 0 auto 18px auto;
+  font-size: 16px;
+  color: #462a1f;
+  background-color: #ffffff;
+  border: 1.5px solid #d4c4b3;
+  border-radius: 12px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-container input:focus {
+  border-color: #462a1f;
+  box-shadow: 0 0 0 3px rgba(70, 42, 31, 0.12);
+}
+
+.login-container input::placeholder {
+  color: #9c8270;
+}
+
+.login-container a.login-gohome {
+    
+  display: block;
+  margin: 10px auto 24px auto;
+  width: 220px;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  background-color: #462a1f;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-container a.login-gohome:hover {
+  background-color: #321d15;
+}
+
+.login-container a {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 6px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #462a1f;
+  background-color: transparent;
+  border: 1.5px solid #462a1f;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.login-container a:hover {
+  background-color: #462a1f;
+  color: #ffffff;
+}
+
+ 

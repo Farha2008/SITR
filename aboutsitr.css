@@ -1,0 +1,109 @@
+
+
+body {
+  margin: 0;
+  background-color: #F8F2EA;
+  color: #462a1f;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-color: #F3E6D6;
+  color: #462a1f;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #462a1f;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #462a1f;
+  font-weight: 600;
+  font-size: 16px;
+}
+.about-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #f5e4d5;
+    min-height: 580px;
+    padding: 40px 5%;
+    gap: 35px;
+}
+
+/* Text Section */
+.about-text {
+    width: 48%;
+    color: #593b2c;
+}
+
+.about-text h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+}
+
+.heart-line {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.heart-line span {
+    width: 120px;
+    height: 1px;
+    background-color: #79543e;
+}
+
+.about-text h2 {
+    font-size: 30px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+.about-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.discover-btn {
+    display: inline-block;
+    background-color: #79513b;
+    color: white;
+    text-decoration: none;
+    padding: 16px 30px;
+    border-radius: 35px;
+    font-size: 18px;
+}
+
+/* Image Section */
+.about-image {
+    width: 52%;
+    height: 500px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 180px 0 0 180px;
+}
+

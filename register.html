@@ -1,0 +1,72 @@
+     <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SITR | Create Account</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"href="register.css"
+</head>
+<body class="register-page">
+  <div class="register-wrapper">
+    <div class="register-side">
+      <h2>SITR</h2>
+      <p>Step into a world of modest elegance and create your account to start your journey with us.</p>
+      <a href="login.html" class="register-side-link">Already have an account? Login</a>
+    </div>
+
+    <div class="register-form-panel">
+      <div class="register-top-banner">
+        <h1>Create Account</h1>
+        <p class="register-subtitle">Step into modest elegance with SITR</p>
+      </div>
+
+      <form action="home.html">
+        <div class="register-grid">
+          <div class="register-field">
+            <label for="reg-name">Full Name</label>
+            <input id="reg-name" type="text" placeholder="Full Name" required>
+          </div>
+
+          <div class="register-field">
+            <label for="reg-phone">Phone Number</label>
+            <input id="reg-phone" type="tel" placeholder="Phone Number" required>
+          </div>
+
+          <div class="register-field full-width">
+            <label for="reg-email">Email Address</label>
+            <input id="reg-email" type="email" placeholder="Email Address" required>
+          </div>
+
+          <div class="register-field full-width">
+            <label for="reg-address">Address</label>
+            <input id="reg-address" type="text" placeholder="Address" required>
+          </div>
+
+          <div class="register-field">
+            <label for="reg-size">Preferred Size (Optional)</label>
+            <select id="reg-size">
+              <option value="">Select Size (Optional)</option>
+              <option value="S">S</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+              <option value="2XL">2XL</option>
+            </select>
+          </div>
+
+          <div class="register-field">
+            <label for="reg-password">Password</label>
+            <input id="reg-password" type="password" placeholder="Password" required>
+          </div>
+        </div>
+
+        <button type="submit" class="register-submit">Create Account</button>
+
+        <div class="register-back-wrap">
+          <a href="account.html">Back</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
